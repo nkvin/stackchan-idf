@@ -15,7 +15,7 @@ menu "Stackchan Conversation"
 
     config STACKCHAN_OPENAI_VOICE
         string "OpenAI Realtime voice"
-        default "alloy"
+        default "shimmer"
 
     config STACKCHAN_CONV_WS_RX_BUFFER
         int "WebSocket RX reassembly buffer size (bytes)"
